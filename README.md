@@ -13,4 +13,4 @@ I am a Backend Developer who loves diving deep into how complex systems work und
 
 ### 📫 Let's Connect
 * **LinkedIn:** [kamlesh-gehlot](https://www.linkedin.com/in/kamlesh-gehlot/)
-* **Email:** contact.kamlesh.gehlot@gmail.com
+* **Email:** contact - kamlesh.gehlot.dev@gmail.com
